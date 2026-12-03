@@ -590,9 +590,23 @@ log, a spec, an AI answer — and returns it twice, reduced: **Simple**, for a
 reader with no context, and **Technical**, for an expert or another AI. A
 last line names what was left out.
 
+In Claude Code:
+
 ```
 /plugin install super-concise@claude-skill-concise
 ```
+
+In Codex, add the marketplace if needed, then install the plugin:
+
+```powershell
+codex plugin marketplace add RicardoAlbuquerquet/concise
+codex plugin add super-concise@claude-skill-concise
+```
+
+Start a new session after installing or updating. Codex requires review and
+trust of plugin hooks before running them. Its installed skill is
+`super-concise-mode`; ask for it by name or request simpler, shorter answers.
+The slash commands below are Claude Code commands.
 
 Choose the result you need:
 
@@ -606,9 +620,11 @@ Choose the result you need:
   answers in the conversation, until you ask to change it. You can still ask
   for detail whenever you need it.
 
-The skill also activates the ongoing essential-only style when you ask it to
-summarize or simplify, or say you did not understand (for example, “resuma”,
-“simplifique” or “não entendi”). Quoted words alone do not activate it. Ask to
+The skill also activates the ongoing essential-only style when you ask for a
+summary, simpler language, a shorter answer or clarification. Examples include
+“resume”, “em poucas palavras”, “sem enrolação”, “não entendi”, “boiei”,
+“sum it up”, “no fluff”, “break it down” and “I don't get it”. It recognizes
+equivalents in other languages too. Quoted words alone do not activate it. Ask to
 change the style to turn it off; asking for more detail affects that answer.
 The default is one sentence of at most 20 words, in everyday language that
 requires no prior knowledge, with more room when a correct answer requires it.
@@ -627,7 +643,12 @@ by 21:30. The reporting service might need a restart; this is unconfirmed.
 > production stays online. Finish migrations by 21:30. The reporting service
 > may need a restart; this is unconfirmed.
 
-It ships no hooks, so it has no self-update:
+The per-turn hook reminds the agent to apply the requested mode. It uses the
+conversation context rather than a saved session flag, so persistence through
+compaction depends on the host preserving the user's preference. Codex hooks
+require explicit trust and may be unavailable on some execution hosts.
+
+It has no self-update:
 `claude plugin update super-concise@claude-skill-concise` moves it. The
 rules: [`skills/super-concise/SKILL.md`](skills/super-concise/SKILL.md).
 Kiro, Orca and the rest: [`ports/README.md`](ports/README.md#super-concise).
