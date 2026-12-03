@@ -115,8 +115,11 @@ Orca, Cursor and the other agents skills.sh supports:
 npx skills add RicardoAlbuquerquet/concise --skill super-concise --global
 ```
 
-`/super-concise:reduce` exists only in Claude Code. Elsewhere, ask for it by
-name: "super-concise this: …". Not tested in Kiro, Orca or Cursor: this
+The `/super-concise:reduce`, `/super-concise:essential` and
+`/super-concise:focus` commands exist only in Claude Code. Elsewhere, ask for
+the skill by name and request either the two-version reduction, an
+essential-only reduction, or the essential-only style for the conversation.
+Not tested in Kiro, Orca or Cursor: this
 follows their documentation.
 
 ## AGENTS.md

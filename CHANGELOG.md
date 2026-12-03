@@ -6,6 +6,15 @@ release: the self-update hook and `claude plugin update` both compare
 versions, so a change without a bump reaches nobody — and a bump without an
 entry tells nobody what it brought.
 
+## super-concise 0.2.0 — 2026-12-03
+
+- Novo comando `/super-concise:essential`: uma resposta curta e simples, com o resultado e a próxima ação quando necessária.
+- `/super-concise:focus` ativa o mesmo estilo nas próximas respostas da conversa, até o usuário pedir outra forma de resposta.
+- Pedidos como “resuma”, “simplifique” e “não entendi” também ativam o estilo pelo restante da sessão, sem presumir diagnóstico ou capacidade do usuário.
+- Meta padrão de uma frase com até 20 palavras, com espaço adicional para preservar informações essenciais.
+- Linguagem do dia a dia, sem exigir conhecimento prévio; termos necessários são explicados com poucas palavras.
+- Preserva riscos, prazos, incertezas e decisões que mudam o que fazer, sem exigir blocos técnico ou de conteúdo omitido.
+
 ## super-concise 0.1.0 — 2026-11-09
 
 Nova skill, em plugin próprio: reduz qualquer texto a duas versões curtas dos mesmos fatos.

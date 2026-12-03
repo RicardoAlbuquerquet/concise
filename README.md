@@ -594,8 +594,40 @@ last line names what was left out.
 /plugin install super-concise@claude-skill-concise
 ```
 
-Then `/super-concise:reduce <text or file path>`; with nothing after it, it
-reduces the previous reply. It ships no hooks, so it has no self-update:
+Choose the result you need:
+
+- `/super-concise:reduce <text or file path>` returns the simple and technical
+  versions and a line describing what was cut.
+- `/super-concise:essential <text or file path>` returns only the shortest
+  clear answer, including any critical action, deadline, risk or uncertainty.
+  It keeps this style for the rest of the session unless you change it. No
+  technical block or list of omissions is required.
+- `/super-concise:focus` applies the essential-only style to subsequent
+  answers in the conversation, until you ask to change it. You can still ask
+  for detail whenever you need it.
+
+The skill also activates the ongoing essential-only style when you ask it to
+summarize or simplify, or say you did not understand (for example, “resuma”,
+“simplifique” or “não entendi”). Quoted words alone do not activate it. Ask to
+change the style to turn it off; asking for more detail affects that answer.
+The default is one sentence of at most 20 words, in everyday language that
+requires no prior knowledge, with more room when a correct answer requires it.
+Automatic activation and persistence depend on the host
+loading the skill and retaining its instructions during the session.
+
+With no argument, `reduce` and `essential` reduce the previous reply. For example:
+
+```text
+/super-concise:essential The test database will be unavailable Saturday at
+22:00 UTC for about 40 minutes. Production stays online. Finish migrations
+by 21:30. The reporting service might need a restart; this is unconfirmed.
+```
+
+> Saturday at 22:00 UTC, the test database is down for about 40 minutes;
+> production stays online. Finish migrations by 21:30. The reporting service
+> may need a restart; this is unconfirmed.
+
+It ships no hooks, so it has no self-update:
 `claude plugin update super-concise@claude-skill-concise` moves it. The
 rules: [`skills/super-concise/SKILL.md`](skills/super-concise/SKILL.md).
 Kiro, Orca and the rest: [`ports/README.md`](ports/README.md#super-concise).
