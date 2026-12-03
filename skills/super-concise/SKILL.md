@@ -1,6 +1,6 @@
 ---
 name: super-concise
-description: Reduces any text — a thread, a PR, a log, a spec, an AI answer — to two short versions, Simple for a reader with no context and Technical for an expert or another AI. Keeps every fact that changes a decision and names what was left out.
+description: Reduces text to simple and technical versions, or activates an ongoing essential-only style when asked to summarize or simplify, or when the user did not understand. Keeps decision-changing facts.
 license: MIT
 compatibility: Any agent that reads SKILL.md files. Needs file access only when the text to reduce is given as a path.
 metadata:
@@ -14,6 +14,23 @@ Turn one text into two short versions of the same facts. **Simple** is for a
 person who knows nothing about the subject. **Technical** is for an expert, or
 another AI, that will act on it. Reduce hard, and keep everything that changes
 what the reader does.
+
+When the user asks to summarize or simplify, says they did not understand, asks
+for **essential-only**, or invokes `/super-concise:essential` or
+`/super-concise:focus`, read `references/essential.md` and activate that style
+for the rest of the session. Examples include "resuma", "simplifique" and
+"não entendi", including equivalent requests in other languages. Apply it to
+the triggering request and subsequent replies instead of the three-part output
+and budget below. If the user later asks to change the style, follow that request.
+
+Use context to distinguish the user's own request from quoted text or a request
+to analyze those words. A request for a detailed answer takes priority for
+that answer and does not turn the mode off. Answer subsequent questions
+directly; do not treat each as a request to summarize the previous reply. Apply
+source resolution when reducing a source, and fidelity to both modes. Never
+infer a diagnosis or intelligence from the request. An explicit request for the
+two-version `/super-concise:reduce` format takes precedence for that reply;
+it does not disable an already active essential-only style.
 
 ## What to reduce
 
