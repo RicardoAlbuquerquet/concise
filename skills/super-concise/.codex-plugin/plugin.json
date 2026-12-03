@@ -1,0 +1,10 @@
+{
+  "name": "super-concise",
+  "version": "0.2.1",
+  "description": "A plain-language essential-only mode that activates on requests to simplify and stays active in the conversation.",
+  "author": { "name": "Ricardo Albuquerque", "url": "https://github.com/RicardoAlbuquerquet" },
+  "homepage": "https://github.com/RicardoAlbuquerquet/concise",
+  "repository": "https://github.com/RicardoAlbuquerquet/concise",
+  "license": "MIT",
+  "skills": "./skills/"
+}

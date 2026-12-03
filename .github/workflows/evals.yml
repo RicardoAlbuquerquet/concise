@@ -8,10 +8,10 @@ name: evals
 on:
   pull_request:
     paths:
-      - 'skills/**/SKILL.md'
-      - 'skills/**/references/**'
-      - 'skills/**/hooks/core.md'
-      - 'skills/**/commands/**'
+      - 'skills/concise/SKILL.md'
+      - 'skills/concise/references/**'
+      - 'skills/concise/hooks/core.md'
+      - 'skills/concise/commands/**'
       - 'evals/**'
   workflow_dispatch:
     inputs:

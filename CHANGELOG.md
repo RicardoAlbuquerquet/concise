@@ -6,6 +6,11 @@ release: the self-update hook and `claude plugin update` both compare
 versions, so a change without a bump reaches nobody — and a bump without an
 entry tells nobody what it brought.
 
+## super-concise 0.2.1 — 2026-12-03
+
+- Reconhece mais pedidos em português e inglês de resumo, linguagem simples, respostas curtas e esclarecimento, inclusive variações informais e erros evidentes de digitação.
+- Pacote de skill para descoberta no Codex e no Claude Code, manifesto do Codex e lembrete por mensagem para aplicar o modo quando solicitado.
+
 ## super-concise 0.2.0 — 2026-12-03
 
 - Novo comando `/super-concise:essential`: uma resposta curta e simples, com o resultado e a próxima ação quando necessária.

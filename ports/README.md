@@ -97,8 +97,17 @@ this follows its documentation.
 
 ## super-concise
 
-The second skill in this repository has no generated port: every tool that
-reads `SKILL.md` files loads `skills/super-concise/` as it is.
+The plugin ships a Codex manifest and a discoverable `super-concise-mode`
+skill. Add the marketplace as in [Codex](#codex), then run:
+
+```bash
+codex plugin add super-concise@claude-skill-concise
+```
+
+Start a new session and review and trust its hook if prompted. The hook
+reminds the agent to apply the mode; it does not save a flag, and its operation
+depends on the host running trusted hooks. The skill remains usable without it.
+The root skill can also be copied into tools that read `SKILL.md` files.
 
 Kiro, for every project:
 
@@ -119,8 +128,7 @@ The `/super-concise:reduce`, `/super-concise:essential` and
 `/super-concise:focus` commands exist only in Claude Code. Elsewhere, ask for
 the skill by name and request either the two-version reduction, an
 essential-only reduction, or the essential-only style for the conversation.
-Not tested in Kiro, Orca or Cursor: this
-follows their documentation.
+Not tested in Kiro, Orca or Cursor: this follows their documentation.
 
 ## AGENTS.md
 

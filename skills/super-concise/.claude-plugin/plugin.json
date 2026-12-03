@@ -1,7 +1,7 @@
 {
   "name": "super-concise",
-  "description": "English. Reduces text to simple and technical versions, or to only the essentials in plain language. Keeps the facts that change a decision. Ships the skill and the reduce, essential and focus commands.",
-  "version": "0.2.0",
+  "description": "English. Reduces text to simple and technical versions, or to only the essentials in plain language. Keeps the facts that change a decision. Ships the skill, reduce, essential and focus commands, and an activation reminder hook.",
+  "version": "0.2.1",
   "author": { "name": "Ricardo Albuquerque", "url": "https://github.com/RicardoAlbuquerquet" },
   "homepage": "https://github.com/RicardoAlbuquerquet/concise",
   "repository": "https://github.com/RicardoAlbuquerquet/concise",
