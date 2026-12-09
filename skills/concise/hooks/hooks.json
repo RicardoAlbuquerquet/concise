@@ -85,6 +85,17 @@
           }
         ]
       }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PLUGIN_ROOT/hooks/verify-response.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }

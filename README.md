@@ -301,7 +301,8 @@ transformations. Four of them come out longer.
 | | `/concise:trim` | cuts the dead text out of code and screens — comments that repeat the code, copy that repeats the screen |
 | | `/concise:audit` | runs the audit agent on a draft, a file, or a PR body and relays the report |
 | | `audit` agent | returns only the violations in a draft — quote, rule, fix |
-| **Guards** | credit guard | `PreToolUse` hook that denies `git commit` / `gh pr create` carrying AI credit |
+| **Guards** | response check | `Stop` hook asks the agent to verify every final answer once before returning it |
+| | credit guard | `PreToolUse` hook that denies `git commit` / `gh pr create` carrying AI credit |
 | | route hint | `PreToolUse` hook that stops the session's first `git commit`, first comment and first `gh pr create` to point at the command that writes each; repeat the call to go ahead |
 | | [`extras/stop-audit`](extras/stop-audit/README.md) | opt-in per-turn style judge, installed by hand |
 
@@ -322,6 +323,8 @@ holds where the first fades:
 |---|---|---|
 | **Output style**, forced | the system prompt | every request — and Claude Code reminds the model of an active style mid-conversation |
 | **Turn reminder**, from a `UserPromptSubmit` hook | beside your message, unseen in the transcript | every prompt |
+
+Inspired by [corno-confere](https://github.com/adlernatanael/corno-skills), a `Stop` hook sends each final answer back once for a verification pass. It asks the agent to check claims against evidence, verify uncertain facts, and compare delivered work with the request. This adds a model turn and latency; the hook requests a check, it cannot prove the agent performed it or guarantee that an answer is correct. It requires Node.js and a host that supports Claude Code `Stop` hooks. If the hook fails or is unavailable, the core still instructs the agent to check, but cannot enforce a second pass. Copied rules and other ports carry the instruction only.
 
 The output style carries the ~95-line core, about 950 tokens, from one
 file: [`hooks/core.md`](skills/concise/hooks/core.md); CI fails when the two

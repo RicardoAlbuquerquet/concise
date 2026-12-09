@@ -27,6 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/test-hooks.sh
+      - run: node --test scripts/test-verify-response.mjs
 
   # A rule edited in the skill and not rebuilt leaves Cursor and ChatGPT on
   # the old text, which is worse than having no port at all.

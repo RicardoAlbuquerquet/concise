@@ -6,6 +6,10 @@ release: the self-update hook and `claude plugin update` both compare
 versions, so a change without a bump reaches nobody — and a bump without an
 entry tells nobody what it brought.
 
+## concise 1.93.0 ? 2026-12-09
+
+- Ask for an evidence check before every final response, and compare delivered work with the request. The Stop hook requests one extra pass; it cannot guarantee correctness.
+
 ## super-concise 0.2.1 — 2026-12-03
 
 - Reconhece mais pedidos em português e inglês de resumo, linguagem simples, respostas curtas e esclarecimento, inclusive variações informais e erros evidentes de digitação.

@@ -97,6 +97,8 @@ A tool-progress message is useful only when it contains a finding or changes the
 
 ### Before sending
 
+Before every final response, check each material claim against the request and available evidence. Verify uncertain, current, high-stakes or task-specific facts with an appropriate source or tool. For completed work, compare every requested item with the actual result and fresh checks; after fixing anything, review the whole list again. Correct unsupported claims, or explicitly say what remains unverified. Never invent evidence or claim a check ran when it did not.
+
 Prefer deleting whole unnecessary sentences before shortening necessary ones.
 
 Rewrite:
