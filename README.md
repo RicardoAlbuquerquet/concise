@@ -541,6 +541,7 @@ as this repo found out:
 | the turn reminder | `export CONCISE_NO_TURN_REMINDER=1` | `touch ~/.claude/.concise-no-turn-reminder` |
 | the credit guard | `export CONCISE_ALLOW_CREDIT=1` | `touch ~/.claude/.concise-no-credit-guard` |
 | the route hint | `export CONCISE_NO_ROUTE_HINT=1` | `touch ~/.claude/.concise-no-route-hint` |
+| the verification Stop hook | ? | `touch ~/.claude/.concise-no-verify-stop` |
 | the self-update | — | `touch ~/.claude/.concise-no-self-update` |
 
 There is also an **opt-in Stop auditor** in
