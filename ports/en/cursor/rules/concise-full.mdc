@@ -62,7 +62,7 @@ When rules conflict, optimize for correct action.
 
 Code, commands, and diffs stay complete.
 
-**Most responses should fit within five lines.** Go longer only when required to preserve important information or when the user explicitly asks for depth.
+**Every reply fits within five lines, fences not counted.** Go longer only when the user asks for depth, or when a fact that changes what the reader does would otherwise be lost.
 
 
 ### Always keep

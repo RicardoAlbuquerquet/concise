@@ -6,6 +6,10 @@ release: the self-update hook and `claude plugin update` both compare
 versions, so a change without a bump reaches nobody — and a bump without an
 entry tells nobody what it brought.
 
+## concise 1.94.0 — 2026-12-24
+
+- **Five lines is the default for every reply**, not for most: the skill, the hook core and the output style now say "every reply fits within five lines, fences not counted", the rule the turn reminder already gave. Longer only when the user asks for depth or a fact that changes what the reader does would be lost.
+
 ## concise 1.93.0 ? 2026-12-09
 
 - Ask for an evidence check before every final response, and compare delivered work with the request. The Stop hook requests one extra pass; it cannot guarantee correctness.
